@@ -7,6 +7,10 @@ import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import cosmicpvp.combat.CombatManager;
+import cosmicpvp.commands.ModCommands;
+import cosmicpvp.enchantments.data.RageManager;
+
 public class CosmicPvPReborn implements ModInitializer {
 	public static final String MOD_ID = "cosmicpvp-reborn";
 
@@ -21,7 +25,12 @@ public class CosmicPvPReborn implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 
-		LOGGER.info("Hello Fabric world!");
+		LOGGER.info("CosmicPvP Reborn Initialized!");
+		
+		CombatManager.register();
+		RageManager.register();
+		ModCommands.register();
+
 	}
 
 	public static ResourceLocation id(String path) {

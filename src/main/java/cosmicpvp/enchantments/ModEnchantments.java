@@ -1,8 +1,11 @@
 package cosmicpvp.enchantments;
 
+import java.util.List;
+
 import cosmicpvp.enchantments.rarity.EnchantmentRarity;
 
 public class ModEnchantments {
+
     public static final CustomEnchantment RAGE = new CustomEnchantment(
         "rage",
         "Rage",
@@ -10,8 +13,11 @@ public class ModEnchantments {
         6,
         0,
         true,
-        new AppliesTo[] {AppliesTo.SWORD,AppliesTo.AXE},
+        new AppliesTo[] {AppliesTo.SWORD, AppliesTo.AXE},
         "Every combo hit multiplies damage by 1.1x."
     );
-    //AQUI DSP VAN TODOS LOS QUE CREEMOS JUJU
+
+    public static List<CustomEnchantment> getAll() {
+        return List.of(RAGE);
+    }
 }
